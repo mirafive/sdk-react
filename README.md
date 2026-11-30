@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/react). This repository is archived: open issues and pull requests there.
+
 # @mirafive/react
 
 MIRA FIVE for React: consent-aware analytics and revenue attribution with one provider and three
